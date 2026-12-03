@@ -9,7 +9,7 @@
 Final-year B.Tech Computer Engineering at **Thapar Institute of Engineering and Technology**<br>
 Graduating May 2027 &nbsp;·&nbsp; Patiala, Punjab
 
-<a href="https://linkedin.com/in/aariv-goel"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/aariv-goel-b20ba1290"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:aarivgoeltt@gmail.com"><img src="https://img.shields.io/badge/Email-aarivgoeltt%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=AarivGoel&color=00ff41&style=flat-square&label=PROFILE+VIEWS)
