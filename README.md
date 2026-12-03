@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:134e13,100:00ff41&height=200&section=header&text=AARIV%20GOEL&fontSize=55&fontColor=00FF41&animation=fadeIn&fontAlignY=35&desc=whoami%20%7C%20grep%20-i%20%22security%22&descAlignY=55&descSize=18&descColor=00FF41" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:134e13,100:00ff41&height=200&section=header&text=AARIV%20GOEL&fontSize=55&fontColor=00FF41&animation=fadeIn&fontAlignY=35&desc=From+finding+vulnerabilities+to+fixing+them&descAlignY=55&descSize=18&descColor=00FF41" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=700&lines=%3E+whoami;Aariv+Goel+-+breaking+systems+to+make+them+safer;%3E+cat+interests.txt;Penetration+Testing+%7C+Digital+Forensics+%7C+AI%2FML;%3E+access_granted_)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=800&lines=Final-year+Computer+Engineering+student;Penetration+Testing+%2B+Digital+Forensics+%2B+AI%2FML;Learning+by+building%2C+breaking%2C+and+documenting;Open+to+cybersecurity+internships)](https://git.io/typing-svg)
 
 ### Entry-Level Cybersecurity Analyst &nbsp;·&nbsp; Penetration Testing &nbsp;·&nbsp; Digital Forensics
 
@@ -22,16 +22,22 @@ Graduating May 2027 &nbsp;·&nbsp; Patiala, Punjab
 
 I'm building toward a career in security analysis, with hands-on practice in penetration testing, vulnerability assessment, network analysis and digital forensics. I learn by building: every project below is something I designed, ran and can walk you through.
 
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&duration=3200&pause=1000&color=00FF41&center=true&vCenter=true&width=800&lines=%F0%9F%8F%86+Found+a+lockout-bypass+vulnerability+automated+scanners+missed;%F0%9F%94%92+Took+a+live+production+app+through+a+full+security+hardening+cycle;%F0%9F%8E%AF+Zero+high-severity+findings+after+a+complete+Kali+Linux+pentest;%F0%9F%A7%A0+Built+an+AI+recommendation+engine+serving+real+users)](https://git.io/typing-svg)
+
+</div>
+
 ---
 
 ## 📂 Projects — click a category to expand
 
-<details open>
+<details>
 <summary><h3>🛡️&nbsp; Cybersecurity Projects</h3></summary>
 
 | Project | What it does | Key concepts |
 |---|---|---|
-| **[BrandScope AI](https://github.com/AarivGoel/BrandScope-AI)**<br>*Complete* | AI-powered marketing platform (Brand Consistency Analysis + CTR Strategy Analyzer). Led a full security-hardening and penetration-test phase on the live, deployed app: RBAC, JWT hardening, brute-force lockout, email-based 2FA, and a SIEM-lite monitoring dashboard. Ran a Kali Linux pentest (Nmap, Nikto, OWASP ZAP, manual testing) that uncovered and documented a real lockout-bypass vulnerability via source-code review. | Penetration testing · RBAC · 2FA · SIEM-lite monitoring · Vulnerability research |
+| **[BrandScope AI](https://github.com/AarivGoel/BrandScope-AI)**<br>*Complete* | AI-powered marketing platform (Brand Consistency Analysis + CTR Strategy Analyzer), built with a 2-person team. Led a full security-hardening and penetration-test phase on the live, deployed app: RBAC, JWT hardening, brute-force lockout, email-based 2FA, and a SIEM-lite monitoring dashboard. Ran a Kali Linux pentest (Nmap, Nikto, OWASP ZAP, manual testing) that uncovered and documented a real lockout-bypass vulnerability via source-code review. | Penetration testing · RBAC · 2FA · SIEM-lite monitoring · Vulnerability research |
 | **[Sentinel — Link Guard](https://github.com/AarivGoel/sentinel-extension)**<br>*In progress* | Real-time phishing and malicious-URL detection engine. Scores every link from 0 to 100 using threat heuristics: brand impersonation, homograph (punycode) domains, raw-IP hosts, "@" redirection tricks, subdomain stacking, high-abuse TLDs and missing HTTPS. Being extended toward AI-based voice-scam detection. | Phishing detection · Social-engineering defense · Threat heuristics |
 | **[Hospital Management System](https://github.com/AarivGoel/hospital-management-system)**<br>*Complete* | Relational database of 520 patients, 12 doctors and 1,000+ appointments across 3 linked tables (foreign keys, indexes). Role-based access control through SQL views: receptionist, doctor and admin each see only the columns their role allows. | SQL · Database design · Access control · Protecting sensitive data |
 
@@ -49,12 +55,9 @@ I'm building toward a career in security analysis, with hands-on practice in pen
 
 ---
 
-## 📊 GitHub stats
+## 📊 GitHub activity
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=AarivGoel&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AarivGoel&layout=compact&theme=chartreuse-dark&hide_border=true" height="165"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AarivGoel&theme=chartreuse-dark&hide_border=true" />
 
